@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "Avant/Aprés",
+      "author": "",
+      "content": "🏡 Rénov’Art – Transformez vos espaces de vie. 📸 Avant / Après : la magie de la transformation Chaque projet est une histoire. Nous aimons montrer à nos clients la différence spectaculaire entre l’avant et l’après : - Avant : espaces vieillissants, peu fonctionnels, parfois sombres - Après : intérieurs lumineux, modernes, optimisés et personnalisés Ces transformations ne sont pas seulement esthétiques : elles améliorent votre confort, valorisent votre bien immobilier et reflètent votre style de vie. 🌟 Conclusion Chez Rénov’Art, nous croyons que chaque appartement ou maison mérite une seconde vie. Grâce à notre expertise, vos espaces se métamorphosent pour devenir des lieux où il fait bon vivre.",
+      "image": "avant.jpeg"
+    },
+    {
+      "id": "2",
+      "title": "Plâtrier/Peinture",
+      "author": "",
+      "content": "Spécialistes du plâtre et de la peinture, nous intervenons pour transformer vos murs et plafonds en véritables toiles de décoration. Notre savoir-faire allie technicité et esthétique, afin de créer des espaces harmonieux, lumineux et durables. 🔨 Nos prestations - Plâtrerie traditionnelle et moderne : pose de cloisons, doublages, faux plafonds, enduits décoratifs - Peinture intérieure et extérieure : finitions mates, satinées ou brillantes, choix infini de couleurs - Rénovation et remise en état : réparation de fissures, lissage des surfaces, rafraîchissement complet - Décoration personnalisée : effets spéciaux (stucco, béton ciré, patines) pour un intérieur unique 📸 Avant / Après - Avant : murs abîmés, fissures visibles, peintures ternes - Après : surfaces lisses, couleurs éclatantes, ambiance chaleureuse et moderne Chaque projet est une métamorphose qui redonne vie à votre habitat et valorise votre patrimoine immobilier. 🤝 Nos engagements - Qualité artisanale : des finitions impeccables et durables - Conseil personnalisé : accompagnement dans le choix des matériaux et des teintes - Respect des délais : organisation rigoureuse pour un chantier serein - Écoute et proximité : une relation de confiance avec nos clients 🌟 Conclusion Le plâtrier-peintre est bien plus qu’un exécutant : c’est un créateur d’ambiance. Grâce à notre expertise, vos murs deviennent le reflet de votre style et de votre personnalité. 👉 Souhaites-tu que je prépare aussi une version plus courte et percutante, idéale pour une brochure commerciale ou une annonce publicitaire, afin de séduire rapidement tes futurs clients ? ",
+      "image": "plâtrier-peintre.jpeg"
+    },
+    {
+      "id": "3",
+      "title": "Electricité",
+      "author": "",
+      "content": "🔌 Nos prestations - Installations neuves : câblage complet, tableaux électriques, prises et éclairages - Rénovation : mise aux normes, remplacement d’anciens équipements, optimisation énergétique - Dépannage rapide : intervention en cas de panne ou dysfonctionnement - Domotique et modernisation : systèmes connectés, gestion intelligente de l’éclairage et du chauffage - Sécurité : alarmes, détecteurs de fumée, vidéosurveillance 🌟 Conclusion: L’électricien n’est pas seulement un technicien : c’est le garant de votre sécurité et de votre confort au quotidien. Avec ÉlecPro, vos installations électriques deviennent fiables, modernes et prêtes pour l’avenir. ",
+      "image": "electricien.jpeg"
+    },
+    {
+      "id": "4",
+      "title": "Plomberie",
+      "author": "",
+      "content": "🔧 Nos prestations - Installation neuve : réseaux d’eau, sanitaires, robinetterie, chauffe-eau - Rénovation : remplacement de tuyauteries, modernisation de salles de bain et cuisines - Dépannage rapide : fuites, pannes de chauffe-eau, problèmes de pression - Entretien préventif : détartrage, contrôle des installations, optimisation de la consommation - Solutions écologiques : équipements économes en eau, chauffe-eau thermodynamiques 📸 Avant / Après - Avant : tuyaux vétustes, fuites récurrentes, équipements obsolètes - Après : réseau d’eau fiable, salle de bain moderne, confort optimal au quotidien 🤝 Nos engagements - Réactivité : interventions rapides en cas d’urgence - Transparence : devis clairs et respect des délais - Qualité garantie : matériaux durables et finitions soignées - Écoute : conseils personnalisés pour chaque projet 🌟 Conclusion: Le plombier est bien plus qu’un réparateur : c’est le garant de votre confort et de la pérennité de vos installations. Avec AquaServices, vos projets de plomberie prennent vie dans la sérénité et la confiance. 👉 Veux-tu que je prépare aussi une version courte et impactante (style brochure publicitaire avec slogan + points forts), comme je l’ai fait pour le plâtrier-peintre et l’électricien ? 🤝 Nos engagements - Réactivité : interventions rapides en cas d’urgence - Transparence : devis clairs et respect des délais - Qualité garantie : matériaux durables et finitions soignées - Écoute : conseils personnalisés pour chaque projet 🌟 Conclusion: Le plombier est bien plus qu’un réparateur : c’est le garant de votre confort et de la pérennité de vos installations. Avec AquaServices, vos projets de plomberie prennent vie dans la sérénité et la confiance. 👉 Veux-tu que je prépare aussi une version courte et impactante (style brochure publicitaire avec slogan + points forts), comme je l’ai fait pour le plâtrier-peintre et l’électricien ? ",
+      "image": "plombier.jpeg"
+    },
+    {
+      "id": "5",
+      "title": "Carrelage",
+      "author": "",
+      "content": "Le carrelage est bien plus qu’un simple revêtement : il allie esthétique et praticité. Nos carreleurs réalisent la pose de carrelage mural et au sol, en intérieur comme en extérieur.\n- Large choix de styles : moderne, classique, design\n- Pose soignée et durable\n- Conseils personnalisés pour harmoniser vos espaces\n👉 Résultat : des surfaces élégantes, résistantes et faciles d’entretien.",
+      "image": "carreleur.jpeg"
+    },
+    {
+      "id": "6",
+      "title": "Parquet",
+      "author": "",
+      "content": "Le parquet apporte chaleur et authenticité à vos intérieurs. Nos artisans posent et rénovent tous types de parquets : massif, stratifié, contrecollé.\n- Pose flottante, collée ou clouée\n- Rénovation et ponçage pour redonner vie à vos sols\n- Finitions variées : huilé, verni, mat ou brillant\n👉 Résultat : un sol noble et intemporel qui valorise votre habitat.",
+      "image": "parquet.jpeg"
+    },
+    {
+      "id": "7",
+      "title": "Cuisine",
+      "author": "",
+      "content": "La cuisine est le cœur de la maison. Nous concevons et rénovons des cuisines sur mesure, adaptées à vos besoins et à votre style.\n- Aménagement ergonomique et fonctionnel\n- Pose de meubles et électroménagers\n- Revêtements modernes et résistants\n- Optimisation des espaces de rangement\n👉 Résultat : une cuisine conviviale, pratique et esthétique.",
+      "image": "cuisines.jpeg"
+    },
+    {
+      "id": "8",
+      "title": "Serrurerie-Metallerie",
+      "author": "",
+      "content": "La serrurerie et la métallerie garantissent sécurité et robustesse, tout en apportant une touche design. Nos serruriers-métalliers interviennent pour :\n- Installation et dépannage de serrures\n- Fabrication et pose de garde-corps, rampes, portails\n- Créations métalliques sur mesure (design industriel, contemporain)\n👉 Résultat : des solutions sécurisées et esthétiques, adaptées à vos besoins.",
+      "image": "serrurier.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+
+.barre{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+/* .barre:hover{
+    border-radius: 30px;
+    background-color: black;
+    list-style-type: none;
+    padding: 10px;
+    color: red;
+    font-size: 24px;
+} */
+/* .head-nav {
+    margin-top: -20px;
+    display: flex;
+    justify-content: space-around;
+    font-size: medium;
+    min-width: 600px;
+} */
+/* a:hover{
+    border: solid 1px white;
+    font-size: 18px;
+    box-shadow: white 0px 5px 15px;
+}  */
+
+header {
+    height: 56px;
+    display: flex;
+}
+
+nav {
+     /* margin-top: -20px; */
+    color: red ;
+    display: flex;
+    justify-content: space-around;
+    min-width: 600px;
+    font-size:x-large;
+    /* height: 100%; */
+    width: 100%;
+    color: red;
+}
+
+.hero{
+  height: 30vh;
+  background-image: url("/images/appartements.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 100px;
+}
+ .active {
+
+    color: red;
+    background-color: black;
+    /* margin-top: -20px; */
+     display: flex;
+    justify-content: space-around; 
+    font-size:x-large;
+     /* min-width: 600px;  */
+         text-align: right;
+} 
+.titre{
+   
+    text-align: right;
+}
+
+input{
+display: flex;
+justify-content: center;
+border-radius: 10px;
+
+}
+form{
+    margin: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+@media(max-width: 850px){
+    nav {
+        display: flex;
+        padding:  0.5rem 1rem;
+        justify-content: center;
+    }
+}
